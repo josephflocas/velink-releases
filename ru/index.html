@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velink — Беспроводной второй монитор Windows, управление Android с ПК и Smart TV</title>
+  <meta name="description" content="Превратите смартфон, планшет, ноутбук или ТВ в беспроводной второй монитор для Windows или управляйте Android с ПК по USB и Wi-Fi. Бесплатные сессии по 15 мин без регистрации." />
+  <meta name="keywords" content="второй монитор windows, беспроводной второй экран, управление android с пк, дублирование экрана, трансляция на android tv, второй дисплей по wifi usb, удаленный экран пк" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://josephflocas.github.io/velink-releases/ru/" />
+  <link rel="alternate" hreflang="en" href="https://josephflocas.github.io/velink-releases/" />
+  <link rel="alternate" hreflang="es" href="https://josephflocas.github.io/velink-releases/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="https://josephflocas.github.io/velink-releases/pt/" />
+  <link rel="alternate" hreflang="ru" href="https://josephflocas.github.io/velink-releases/ru/" />
+  <link rel="alternate" hreflang="x-default" href="https://josephflocas.github.io/velink-releases/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Velink" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Velink — Беспроводной второй монитор Windows, управление Android с ПК и Smart TV" />
+  <meta property="og:description" content="Превратите смартфон, планшет, ноутбук или ТВ в беспроводной второй монитор для Windows или управляйте Android с ПК по USB и Wi-Fi. Бесплатные сессии по 15 мин без регистрации." />
+  <meta property="og:url" content="https://josephflocas.github.io/velink-releases/ru/" />
+  <meta property="og:image" content="https://josephflocas.github.io/velink-releases/assets/screenshots/ru/01-control-android.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Velink — Беспроводной второй монитор Windows, управление Android с ПК и Smart TV" />
+  <meta name="twitter:description" content="Превратите смартфон, планшет, ноутбук или ТВ в беспроводной второй монитор для Windows или управляйте Android с ПК по USB и Wi-Fi. Бесплатные сессии по 15 мин без регистрации." />
+  <meta name="twitter:image" content="https://josephflocas.github.io/velink-releases/assets/screenshots/ru/01-control-android.png" />
+  <meta name="theme-color" content="#160D33" />
+  <link rel="icon" type="image/png" href="../assets/icon.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Velink","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Android, Android TV OS","softwareVersion":"2.3.0","description":"Превратите смартфон, планшет, ноутбук или ТВ в беспроводной второй монитор для Windows или управляйте Android с ПК по USB и Wi-Fi. Бесплатные сессии по 15 мин без регистрации.","url":"https://josephflocas.github.io/velink-releases/ru/","image":"https://josephflocas.github.io/velink-releases/assets/screenshots/ru/01-control-android.png","downloadUrl":["https://apps.microsoft.com/detail/9P92TCHN9B82?cid=velink_landing","https://play.google.com/store/apps/details?id=com.velink.remote&referrer=utm_source%3Dvelink_landing%26utm_medium%3Dweb"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"DigiCreate"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужно ли регистрироваться для использования Velink?","acceptedAnswer":{"@type":"Answer","text":"Нет. Установите Velink на Windows из Microsoft Store и на Android из Google Play, затем подключитесь по QR-коду, 6-значному PIN или USB. Сессии по 15 минут бесплатны без регистрации."}},{"@type":"Question","name":"Работает ли Velink по Wi-Fi и по кабелю USB?","acceptedAnswer":{"@type":"Answer","text":"Да. Вы можете подключаться без проводов по локальному Wi-Fi, удаленно по защищенному коду или через USB для минимальной задержки."}},{"@type":"Question","name":"Можно ли использовать телефон или планшет как второй монитор?","acceptedAnswer":{"@type":"Answer","text":"Да. Поддерживается как независимый виртуальный второй экран, так и дублирование всего монитора или одного окна."}},{"@type":"Question","name":"Безопасно ли управлять Android с компьютера?","acceptedAnswer":{"@type":"Answer","text":"Да. Сигналинг сессий зашифрован. Опциональный AccessibilityService API используется только во время активных сеансов, запущенных вами."}}]}</script>
+</head>
+<body data-page-lang="ru">
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="https://josephflocas.github.io/velink-releases/ru/">
+        <img src="../assets/icon.png" alt="Velink logo" width="38" height="38" />
+        <span>velink</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features">Функции</a>
+        <a href="#gallery">Превью</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Язык">
+          <a class="lang-btn" href="../index.html" data-lang-choice="en" aria-label="EN">EN</a>
+          <a class="lang-btn" href="../es/index.html" data-lang-choice="es" aria-label="ES">ES</a>
+          <a class="lang-btn" href="../pt/index.html" data-lang-choice="pt" aria-label="PT">PT</a>
+          <a class="lang-btn active" href="../ru/index.html" data-lang-choice="ru" aria-label="RU">RU</a>
+        </div>
+        <a class="nav-cta" href="#download">Скачать бесплатно</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="download">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="dot-live"></span>
+            <span>v2.3.0 в Microsoft Store и Google Play · Бесплатный старт</span>
+          </div>
+          <h1>Ваш <span class="accent">второй монитор</span> и управление Android на Windows</h1>
+          <p class="hero-sub">Управляйте Android-смартфоном с клавиатуры и мыши ПК, расширяйте рабочий стол Windows на телефон, планшет, ноутбук или ТВ по Wi-Fi или USB и начинайте бесплатно с сессий по 15 минут без аккаунта.</p>
+
+          <div class="store-buttons" data-store-group>
+            <a class="store-btn store-ms" href="https://apps.microsoft.com/detail/9P92TCHN9B82?cid=velink_landing" target="_blank" rel="noopener noreferrer" data-os="windows">
+              <span class="rec-tag" hidden>Рекомендуется для Windows</span>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="9" height="9" fill="#F25022"/><rect x="13" y="2" width="9" height="9" fill="#7FBA00"/><rect x="2" y="13" width="9" height="9" fill="#00A4EF"/><rect x="13" y="13" width="9" height="9" fill="#FFB900"/></svg>
+              <span class="store-text">
+                <small>Скачать в</small>
+                <strong>Microsoft Store</strong>
+              </span>
+            </a>
+            <a class="store-btn store-gp" href="https://play.google.com/store/apps/details?id=com.velink.remote&referrer=utm_source%3Dvelink_landing%26utm_medium%3Dweb" target="_blank" rel="noopener noreferrer" data-os="android">
+              <span class="rec-tag" hidden>Рекомендуется для Android</span>
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 2.8c-.4.4-.6 1-.6 1.7v15c0 .7.2 1.3.6 1.7l.1.1 8.4-8.4v-.2L4.1 2.7 4 2.8z" fill="#32BBFF"/><path d="M15.3 15.7l-2.8-2.8v-.2l2.8-2.8.1.1 3.3 1.9c.9.5.9 1.4 0 1.9l-3.4 1.9z" fill="#FFCE00"/><path d="M15.4 15.6L12.5 12.7 4 21.2c.3.3.9.4 1.5 0l9.9-5.6z" fill="#F04336"/><path d="M15.4 9.8L5.5 4.2c-.6-.3-1.2-.3-1.5 0l8.5 8.5 2.9-2.9z" fill="#00E676"/></svg>
+              <span class="store-text">
+                <small>ДОСТУПНО В</small>
+                <strong>Google Play</strong>
+              </span>
+            </a>
+          </div>
+
+          <div class="trust-grid">
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Бесплатные сессии по 15 мин</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Без регистрации для старта</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Поддержка USB и Wi-Fi</span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Шифрование E2E сигналинга</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="../assets/screenshots/ru/01-control-android.png" alt="Управляйте приложениями Android с клавиатуры ПК по USB или Wi-Fi." width="1920" height="1080" fetchpriority="high" />
+          </div>
+          <div class="qr-card">
+            <img src="../assets/google-play-qr.svg" alt="QR code to download Velink on Google Play" width="92" height="92" />
+            <div>
+              <strong>QR-код для Android и ТВ</strong>
+              <p>Установите Velink на смартфон, планшет или Android TV OS для быстрого сопряжения.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">ЧЕТЫРЕ РЕЖИМА В ОДНОМ ПРИЛОЖЕНИИ</span>
+          <h2>Все для удобной работы с несколькими экранами</h2>
+        </div>
+        <div class="features-grid">
+          
+        <article class="feature-card">
+          <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          <span class="feature-tag">USB и Wi-Fi</span>
+          <h3>Управление Android с ПК</h3>
+          <p>Открывайте приложения, отвечайте на сообщения с клавиатуры Windows, плавно прокручивайте экран, смотрите уведомления и передавайте файлы.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <span class="feature-tag">Второй дисплей</span>
+          <h3>Беспроводной второй монитор Windows</h3>
+          <p>Расширьте рабочий стол Windows на смартфон, планшет или ноутбук — или дублируйте весь экран или отдельное окно в 60 FPS.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><polyline points="17 2 12 5 7 2"/></svg></div>
+          <span class="feature-tag">1080p Full HD</span>
+          <h3>Трансляция ПК или телефона на ТВ</h3>
+          <p>Превратите телевизор или приставку с Android TV OS в беспроводной экран 16:9. Подключение по QR или 6-значному PIN без проводов.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="12" height="9" rx="1.5"/><rect x="10" y="11" width="12" height="9" rx="1.5"/></svg></div>
+          <span class="feature-tag">LAN и удаленно</span>
+          <h3>Демонстрация и управление ПК–ПК</h3>
+          <p>Автопоиск других ПК с Velink в локальной сети Wi-Fi или удаленное подключение по защищенному 6-значному коду.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">VELINK В ДЕЙСТВИИ</span>
+          <h2>Создано для скорости, четкости и простого подключения</h2>
+        </div>
+        <div class="gallery-grid">
+          
+        <figure class="gallery-item">
+          <img src="../assets/screenshots/ru/01-control-android.png" alt="Управляйте приложениями Android с клавиатуры ПК по USB или Wi-Fi." width="1920" height="1080" loading="lazy" />
+          <figcaption>Управляйте приложениями Android с клавиатуры ПК по USB или Wi-Fi.</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="../assets/screenshots/ru/02-second-monitor.png" alt="Расширяйте или дублируйте экран Windows как второй беспроводной монитор." width="1920" height="1080" loading="lazy" />
+          <figcaption>Расширяйте или дублируйте экран Windows как второй беспроводной монитор.</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="../assets/screenshots/ru/03-smart-tv.png" alt="Специальный режим приемника 16:9 для Android TV OS с QR и PIN." width="1920" height="1080" loading="lazy" />
+          <figcaption>Специальный режим приемника 16:9 для Android TV OS с QR и PIN.</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img src="../assets/screenshots/ru/04-pc-to-pc.png" alt="Автопоиск устройств в Wi-Fi или удаленное подключение по коду." width="1920" height="1080" loading="lazy" />
+          <figcaption>Автопоиск устройств в Wi-Fi или удаленное подключение по коду.</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">ПРОСТО И ПРОЗРАЧНО</span>
+          <h2>Начните бесплатно — Pro нужен только для безлимитного времени</h2>
+        </div>
+        <div class="plans-grid">
+          <article class="plan-card">
+            <span class="plan-label">Velink Бесплатно</span>
+            <div class="plan-price">$0</div>
+            <p class="plan-sub">Без аккаунта</p>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Неограниченные сессии по 15 минут во всех режимах</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Управление и трансляция Android по USB и Wi-Fi</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Дублирование и предпросмотр второго экрана</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Вывод изображения на Smart TV / Android TV OS</span></li>
+            </ul>
+          </article>
+          <article class="plan-card plan-pro">
+            <span class="plan-label">Velink Pro</span>
+            <div class="plan-price">По желанию</div>
+            <p class="plan-sub">Для ежедневной работы</p>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Непрерывные сессии без ограничения времени</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Повышенное качество видео 1080p High Profile</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Полный виртуальный второй монитор</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> <span>Непрерывная работа ПК–ПК и между устройствами</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="kicker">ЧАСТЫЕ ВОПРОСЫ</span>
+          <h2>Короткие ответы перед установкой</h2>
+        </div>
+        <div class="faq-list">
+          
+        <details class="faq-item">
+          <summary>Нужно ли регистрироваться для использования Velink?</summary>
+          <p>Нет. Установите Velink на Windows из Microsoft Store и на Android из Google Play, затем подключитесь по QR-коду, 6-значному PIN или USB. Сессии по 15 минут бесплатны без регистрации.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Работает ли Velink по Wi-Fi и по кабелю USB?</summary>
+          <p>Да. Вы можете подключаться без проводов по локальному Wi-Fi, удаленно по защищенному коду или через USB для минимальной задержки.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Можно ли использовать телефон или планшет как второй монитор?</summary>
+          <p>Да. Поддерживается как независимый виртуальный второй экран, так и дублирование всего монитора или одного окна.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Безопасно ли управлять Android с компьютера?</summary>
+          <p>Да. Сигналинг сессий зашифрован. Опциональный AccessibilityService API используется только во время активных сеансов, запущенных вами.</p>
+        </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div>
+          <h2>Готовы объединить ваши экраны?</h2>
+          <p>Скачайте официальный Velink из Microsoft Store и Google Play.</p>
+        </div>
+        <div class="store-buttons">
+          <a class="store-btn store-ms" href="https://apps.microsoft.com/detail/9P92TCHN9B82?cid=velink_landing" target="_blank" rel="noopener noreferrer" data-os="windows">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="9" height="9" fill="#F25022"/><rect x="13" y="2" width="9" height="9" fill="#7FBA00"/><rect x="2" y="13" width="9" height="9" fill="#00A4EF"/><rect x="13" y="13" width="9" height="9" fill="#FFB900"/></svg>
+            <span class="store-text">
+              <small>Скачать в</small>
+              <strong>Microsoft Store</strong>
+            </span>
+          </a>
+          <a class="store-btn store-gp" href="https://play.google.com/store/apps/details?id=com.velink.remote&referrer=utm_source%3Dvelink_landing%26utm_medium%3Dweb" target="_blank" rel="noopener noreferrer" data-os="android">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 2.8c-.4.4-.6 1-.6 1.7v15c0 .7.2 1.3.6 1.7l.1.1 8.4-8.4v-.2L4.1 2.7 4 2.8z" fill="#32BBFF"/><path d="M15.3 15.7l-2.8-2.8v-.2l2.8-2.8.1.1 3.3 1.9c.9.5.9 1.4 0 1.9l-3.4 1.9z" fill="#FFCE00"/><path d="M15.4 15.6L12.5 12.7 4 21.2c.3.3.9.4 1.5 0l9.9-5.6z" fill="#F04336"/><path d="M15.4 9.8L5.5 4.2c-.6-.3-1.2-.3-1.5 0l8.5 8.5 2.9-2.9z" fill="#00E676"/></svg>
+            <span class="store-text">
+              <small>ДОСТУПНО В</small>
+              <strong>Google Play</strong>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Velink от DigiCreate. Официальный центр загрузок.</span>
+      <div class="footer-links">
+        <a href="https://nexora-relay.onrender.com/privacy" target="_blank" rel="noopener noreferrer">Конфиденциальность</a>
+        <a href="https://nexora-relay.onrender.com/terms" target="_blank" rel="noopener noreferrer">Условия использования</a>
+        <a href="https://github.com/josephflocas/velink-releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../site.js" defer></script>
+</body>
+</html>
