@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://josephflocas.github.io/velink-releases/sitemap.xml
+Sitemap: https://velinkremote.com/sitemap.xml

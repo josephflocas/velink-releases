@@ -20,7 +20,7 @@
         if (code.indexOf('es') === 0) target = 'es/';
         else if (code.indexOf('pt') === 0) target = 'pt/';
         else if (code.indexOf('ru') === 0) target = 'ru/';
-        if (target && /\/velink-releases\/?(index\.html)?$/.test(location.pathname)) {
+        if (target && /^\/(velink-releases\/?)?(index\.html)?$/.test(location.pathname)) {
           location.replace(target);
           return;
         }

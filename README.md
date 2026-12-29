@@ -8,7 +8,7 @@ Convierte cualquier **celular Android, tablet, laptop o Smart TV** en una **2da 
 
 ## Official Download / Descarga Oficial
 
-- **Website / Página oficial:** [https://josephflocas.github.io/velink-releases/](https://josephflocas.github.io/velink-releases/) · [Español](https://josephflocas.github.io/velink-releases/es/) · [Português](https://josephflocas.github.io/velink-releases/pt/) · [Русский](https://josephflocas.github.io/velink-releases/ru/)
+- **Website / Página oficial:** [https://velinkremote.com/](https://velinkremote.com/) · [Español](https://velinkremote.com/es/) · [Português](https://velinkremote.com/pt/) · [Русский](https://velinkremote.com/ru/)
 - **Windows (Microsoft Store):** [Get Velink on Microsoft Store](https://apps.microsoft.com/detail/9P92TCHN9B82?cid=github_readme)
 - **Android & Android TV OS (Google Play):** [Get Velink on Google Play](https://play.google.com/store/apps/details?id=com.velink.remote&referrer=utm_source%3Dgithub_readme%26utm_medium%3Drepo)
 
