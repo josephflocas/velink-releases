@@ -41,5 +41,5 @@ Convierte cualquier **celular Android, tablet, laptop o Smart TV** en una **2da 
 - [Privacy Policy](https://velinkremote.com/privacy/)
 - [Terms of Service](https://velinkremote.com/terms/)
 - [Refund Policy (14-day guarantee via Paddle)](https://velinkremote.com/refund/)
-- Support: velinkcostumerservice@gmail.com
+- Support: support@velinkremote.com
 - © 2026 Velink by DigiCreate. This repository hosts official public marketing pages and releases only.
