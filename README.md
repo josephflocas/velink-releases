@@ -33,11 +33,13 @@ Convierte cualquier **celular Android, tablet, laptop o Smart TV** en una **2da 
 
 ## Free vs. Velink Pro
 
-- **Free:** Unlimited 15-minute sessions for screen mirroring, control, second screen, and TV casting — no sign-up required.
-- **Velink Pro (optional):** Continuous unlimited session time, 1080p High Profile streaming quality, and full Extended Virtual Display workspace.
+- **Free ($0):** Unlimited 15-minute sessions for screen mirroring, control, second screen, and TV casting — no sign-up required.
+- **Velink Pro:** **$4.99 USD/month**, **$29.99 USD/year** (Save 50%), or **$59.99 USD** one-time Founder Lifetime Pass. Unlocks continuous unlimited session time, 1080p High Profile streaming quality, and full Extended Virtual Display workspace (up to 3 devices).
 
-## Legal & Privacy
+## Legal, Refunds &amp; Privacy
 
-- [Privacy Policy](https://nexora-relay.onrender.com/privacy)
-- [Terms of Service](https://nexora-relay.onrender.com/terms)
+- [Privacy Policy](https://velinkremote.com/privacy/)
+- [Terms of Service](https://velinkremote.com/terms/)
+- [Refund Policy (14-day guarantee via Paddle)](https://velinkremote.com/refund/)
+- Support: velinkcostumerservice@gmail.com
 - © 2026 Velink by DigiCreate. This repository hosts official public marketing pages and releases only.

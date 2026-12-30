@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Velink</title>
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://velinkremote.com/privacy/" />
+  <meta name="theme-color" content="#160D33" />
+  <link rel="icon" type="image/png" href="../assets/icon.png" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .legal-main { padding: 48px 0 64px; }
+    .legal-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px; padding: 24px 28px; margin-bottom: 18px; }
+    .legal-card h2 { font-size: 20px; margin-bottom: 10px; color: #ddd6fe; }
+    .legal-card p, .legal-card li { color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .legal-card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .legal-card a { color: #c4b5fd; font-weight: 600; }
+    .legal-header h1 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 8px; }
+    .legal-meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .legal-divider { border: 0; border-top: 1px solid rgba(255,255,255,0.12); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="https://velinkremote.com/">
+        <img src="../assets/icon.png" alt="Velink logo" width="38" height="38" />
+        <span>velink</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-cta" href="https://velinkremote.com/">Back to Velink</a>
+      </div>
+    </div>
+  </header>
+  <main class="legal-main">
+    <div class="container narrow">
+      <div class="legal-header">
+        <h1>Privacy Policy / Política de Privacidad</h1>
+        <p class="legal-meta">Last updated / Última actualización: 2026-12-30 · Support: <a href="mailto:velinkcostumerservice@gmail.com" style="color:#c4b5fd;">velinkcostumerservice@gmail.com</a></p>
+      </div>
+      
+      <section class="legal-card"><h2>1. End-to-End Encryption &amp; Zero Session Recording (EN)</h2>
+        <p>Between Velink desktop and mobile apps, devices pair using a one-time 8-digit PIN (SPAKE2), and screen video, audio, clipboard, files, and remote-control actions are encrypted end-to-end with AES-256-GCM (the optional local Web/iOS viewer operates only if you voluntarily enable it on your LAN). Our relay servers temporarily route opaque encrypted traffic only during active sessions and never decrypt, record, or store screen frames, audio, keystrokes, or transferred files.</p>
+      </section>
+      <section class="legal-card"><h2>2. Sensitive Permissions &amp; Android AccessibilityService</h2>
+        <ul>
+          <li><strong>Screen Capture:</strong> starts only after you explicitly tap <em>Share Screen</em> and stops immediately on disconnect.</li>
+          <li><strong>AccessibilityService API (Velink Control):</strong> used exclusively during active user-initiated remote-control sessions to perform touch gestures, scrolling, navigation buttons (Back, Home, Recents, Lock), text input in focused fields, local privacy mode, and optional notification forwarding. It never collects passwords or keystrokes in the background, never runs outside an active session, never modifies accessibility settings programmatically, and never sells or transmits accessibility data to third parties.</li>
+          <li><strong>Camera &amp; Microphone:</strong> used solely to scan pairing QR codes, optional Webcam mode, or active-session audio/Walkie-Talkie features.</li>
+        </ul>
+      </section>
+      <section class="legal-card"><h2>3. Accounts, Licenses &amp; Payments</h2>
+        <ul>
+          <li><strong>Accounts &amp; multi-device activation (up to 3 devices):</strong> linking a Pro account processes your email via one-time verification code (OTP) or temporary QR pairing, alongside a pseudonymized device identifier, display name, platform, and non-reversible cryptographic key hash.</li>
+          <li><strong>One-time free trial:</strong> stores a non-reversible cryptographic device hash and expiration timestamp solely to prevent repeated abuse of the promotional trial.</li>
+          <li><strong>Windows / Web Payments (Paddle):</strong> <strong>Paddle.com</strong> acts as Merchant of Record for payments, taxes, invoices, and refunds, sharing buyer email, plan, status, and subscription reference. Velink never receives or stores credit card numbers.</li>
+          <li><strong>Android Payments (Google Play):</strong> processed exclusively by Google Play; subscription entitlements are validated automatically without card access.</li>
+        </ul>
+      </section>
+      <section class="legal-card"><h2>4. Retention, Children &amp; Rights</h2>
+        <p>Temporary relay room metadata expires after up to 30 minutes of inactivity. Local error logs redact access codes and tokens automatically. Velink is not directed at children under 13. You may request access, correction, or deletion of account, device, or license records by emailing <a href="mailto:velinkcostumerservice@gmail.com">velinkcostumerservice@gmail.com</a>.</p>
+      </section>
+      <hr class="legal-divider" />
+      <section class="legal-card"><h2>Resumen en Español</h2>
+        <p>Velink cifra de extremo a extremo (AES-256-GCM) el video, audio, portapapeles, archivos y acciones de control entre sus apps; los servidores relay nunca descifran, graban ni almacenan el contenido de tus sesiones. La API opcional <em>AccessibilityService</em> en Android solo funciona durante sesiones activas iniciadas por ti para ejecutar gestos, clics y texto. Para pagos en Windows/Web, <strong>Paddle.com</strong> actúa como <em>Merchant of Record</em> (Velink nunca ve números de tarjeta); en Android los pagos los procesa Google Play. Para solicitar acceso o eliminación de tus datos, escribe a <a href="mailto:velinkcostumerservice@gmail.com">velinkcostumerservice@gmail.com</a>.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Velink by DigiCreate.</span>
+      <div class="footer-links">
+        <a href="https://velinkremote.com/privacy/">Privacy Policy</a>
+        <a href="https://velinkremote.com/terms/">Terms of Service</a>
+        <a href="https://velinkremote.com/refund/">Refund Policy</a>
+        <a href="mailto:velinkcostumerservice@gmail.com">velinkcostumerservice@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
